@@ -28,4 +28,4 @@ documentos/relatorio.pdf
 
 Os modelos históricos de 2020 não alimentam mais o app. A etapa de treinamento é executada no notebook da Parte 3, não no servidor Streamlit.
 
-Hospedagem online ainda não foi testada e não é obrigatória no enunciado acadêmico.
+Publicado e validado em 26/11/2026: https://radar-moradia-sp.streamlit.app/ . Branch `main`, entrada `app.py`, Python 3.12. Confira o escopo e os limites em `SEGURANCA.md`.

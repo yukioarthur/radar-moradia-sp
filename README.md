@@ -4,6 +4,8 @@
 
 O Radar Moradia SP investiga como o valor dos aluguéis anunciados pesa sobre diferentes referências de renda no município de São Paulo. O projeto apresenta mapas de acessibilidade em 2026 e cenários até 2029, com o objetivo de discutir a pressão financeira sobre famílias de menor renda.
 
+**[Abrir o dashboard público](https://radar-moradia-sp.streamlit.app/)**
+
 ## Mapas de acessibilidade
 
 Os mapas classificam os distritos conforme o comprometimento do orçamento para cinco perfis de renda. São cenários de comparação, **não estimativas da renda real dos moradores de cada distrito**.
@@ -49,7 +51,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-A publicação no Streamlit Community Cloud pode utilizar o arquivo principal `app.py`. O endereço público será incluído aqui após o deploy.
+A publicação no Streamlit Community Cloud pode utilizar o arquivo principal `app.py`. O aplicativo está publicado na branch `main`, com entrada `app.py` e Python 3.12.
 
 ## Dados e método
 
