@@ -1,0 +1,468 @@
+ano,modelo,cenario_renda,referencia,classe_projetada,distritos
+2027,Holt log,Alto (8%),B1,ATENCAO,22
+2027,Holt log,Alto (8%),B1,MENOR_COMPROMETIMENTO,53
+2027,Holt log,Alto (8%),B1,SEM_DADOS,20
+2027,Holt log,Alto (8%),B1,SEM_SOBRA,1
+2027,Holt log,Alto (8%),B2,ATENCAO,50
+2027,Holt log,Alto (8%),B2,MENOR_COMPROMETIMENTO,20
+2027,Holt log,Alto (8%),B2,SEM_DADOS,20
+2027,Holt log,Alto (8%),B2,SEM_SOBRA,6
+2027,Holt log,Alto (8%),C1,ATENCAO,44
+2027,Holt log,Alto (8%),C1,MENOR_COMPROMETIMENTO,3
+2027,Holt log,Alto (8%),C1,SEM_DADOS,20
+2027,Holt log,Alto (8%),C1,SEM_SOBRA,29
+2027,Holt log,Alto (8%),C2,ATENCAO,6
+2027,Holt log,Alto (8%),C2,SEM_DADOS,20
+2027,Holt log,Alto (8%),C2,SEM_SOBRA,70
+2027,Holt log,Alto (8%),D/E,SEM_DADOS,20
+2027,Holt log,Alto (8%),D/E,SEM_SOBRA,76
+2027,Holt log,Baixo (0%),B1,ATENCAO,25
+2027,Holt log,Baixo (0%),B1,MENOR_COMPROMETIMENTO,50
+2027,Holt log,Baixo (0%),B1,SEM_DADOS,20
+2027,Holt log,Baixo (0%),B1,SEM_SOBRA,1
+2027,Holt log,Baixo (0%),B2,ATENCAO,52
+2027,Holt log,Baixo (0%),B2,MENOR_COMPROMETIMENTO,16
+2027,Holt log,Baixo (0%),B2,SEM_DADOS,20
+2027,Holt log,Baixo (0%),B2,SEM_SOBRA,8
+2027,Holt log,Baixo (0%),C1,ATENCAO,37
+2027,Holt log,Baixo (0%),C1,MENOR_COMPROMETIMENTO,3
+2027,Holt log,Baixo (0%),C1,SEM_DADOS,20
+2027,Holt log,Baixo (0%),C1,SEM_SOBRA,36
+2027,Holt log,Baixo (0%),C2,ATENCAO,4
+2027,Holt log,Baixo (0%),C2,SEM_DADOS,20
+2027,Holt log,Baixo (0%),C2,SEM_SOBRA,72
+2027,Holt log,Baixo (0%),D/E,SEM_DADOS,20
+2027,Holt log,Baixo (0%),D/E,SEM_SOBRA,76
+2027,Holt log,Central (4%),B1,ATENCAO,24
+2027,Holt log,Central (4%),B1,MENOR_COMPROMETIMENTO,51
+2027,Holt log,Central (4%),B1,SEM_DADOS,20
+2027,Holt log,Central (4%),B1,SEM_SOBRA,1
+2027,Holt log,Central (4%),B2,ATENCAO,53
+2027,Holt log,Central (4%),B2,MENOR_COMPROMETIMENTO,17
+2027,Holt log,Central (4%),B2,SEM_DADOS,20
+2027,Holt log,Central (4%),B2,SEM_SOBRA,6
+2027,Holt log,Central (4%),C1,ATENCAO,39
+2027,Holt log,Central (4%),C1,MENOR_COMPROMETIMENTO,3
+2027,Holt log,Central (4%),C1,SEM_DADOS,20
+2027,Holt log,Central (4%),C1,SEM_SOBRA,34
+2027,Holt log,Central (4%),C2,ATENCAO,5
+2027,Holt log,Central (4%),C2,SEM_DADOS,20
+2027,Holt log,Central (4%),C2,SEM_SOBRA,71
+2027,Holt log,Central (4%),D/E,SEM_DADOS,20
+2027,Holt log,Central (4%),D/E,SEM_SOBRA,76
+2027,Linear log,Alto (8%),B1,ATENCAO,24
+2027,Linear log,Alto (8%),B1,MENOR_COMPROMETIMENTO,51
+2027,Linear log,Alto (8%),B1,SEM_DADOS,20
+2027,Linear log,Alto (8%),B1,SEM_SOBRA,1
+2027,Linear log,Alto (8%),B2,ATENCAO,53
+2027,Linear log,Alto (8%),B2,MENOR_COMPROMETIMENTO,17
+2027,Linear log,Alto (8%),B2,SEM_DADOS,20
+2027,Linear log,Alto (8%),B2,SEM_SOBRA,6
+2027,Linear log,Alto (8%),C1,ATENCAO,39
+2027,Linear log,Alto (8%),C1,MENOR_COMPROMETIMENTO,3
+2027,Linear log,Alto (8%),C1,SEM_DADOS,20
+2027,Linear log,Alto (8%),C1,SEM_SOBRA,34
+2027,Linear log,Alto (8%),C2,ATENCAO,5
+2027,Linear log,Alto (8%),C2,SEM_DADOS,20
+2027,Linear log,Alto (8%),C2,SEM_SOBRA,71
+2027,Linear log,Alto (8%),D/E,SEM_DADOS,20
+2027,Linear log,Alto (8%),D/E,SEM_SOBRA,76
+2027,Linear log,Baixo (0%),B1,ATENCAO,28
+2027,Linear log,Baixo (0%),B1,MENOR_COMPROMETIMENTO,47
+2027,Linear log,Baixo (0%),B1,SEM_DADOS,20
+2027,Linear log,Baixo (0%),B1,SEM_SOBRA,1
+2027,Linear log,Baixo (0%),B2,ATENCAO,53
+2027,Linear log,Baixo (0%),B2,MENOR_COMPROMETIMENTO,15
+2027,Linear log,Baixo (0%),B2,SEM_DADOS,20
+2027,Linear log,Baixo (0%),B2,SEM_SOBRA,8
+2027,Linear log,Baixo (0%),C1,ATENCAO,37
+2027,Linear log,Baixo (0%),C1,MENOR_COMPROMETIMENTO,1
+2027,Linear log,Baixo (0%),C1,SEM_DADOS,20
+2027,Linear log,Baixo (0%),C1,SEM_SOBRA,38
+2027,Linear log,Baixo (0%),C2,ATENCAO,3
+2027,Linear log,Baixo (0%),C2,SEM_DADOS,20
+2027,Linear log,Baixo (0%),C2,SEM_SOBRA,73
+2027,Linear log,Baixo (0%),D/E,SEM_DADOS,20
+2027,Linear log,Baixo (0%),D/E,SEM_SOBRA,76
+2027,Linear log,Central (4%),B1,ATENCAO,25
+2027,Linear log,Central (4%),B1,MENOR_COMPROMETIMENTO,50
+2027,Linear log,Central (4%),B1,SEM_DADOS,20
+2027,Linear log,Central (4%),B1,SEM_SOBRA,1
+2027,Linear log,Central (4%),B2,ATENCAO,53
+2027,Linear log,Central (4%),B2,MENOR_COMPROMETIMENTO,16
+2027,Linear log,Central (4%),B2,SEM_DADOS,20
+2027,Linear log,Central (4%),B2,SEM_SOBRA,7
+2027,Linear log,Central (4%),C1,ATENCAO,37
+2027,Linear log,Central (4%),C1,MENOR_COMPROMETIMENTO,3
+2027,Linear log,Central (4%),C1,SEM_DADOS,20
+2027,Linear log,Central (4%),C1,SEM_SOBRA,36
+2027,Linear log,Central (4%),C2,ATENCAO,5
+2027,Linear log,Central (4%),C2,SEM_DADOS,20
+2027,Linear log,Central (4%),C2,SEM_SOBRA,71
+2027,Linear log,Central (4%),D/E,SEM_DADOS,20
+2027,Linear log,Central (4%),D/E,SEM_SOBRA,76
+2027,Persistência,Alto (8%),B1,ATENCAO,20
+2027,Persistência,Alto (8%),B1,MENOR_COMPROMETIMENTO,55
+2027,Persistência,Alto (8%),B1,SEM_DADOS,20
+2027,Persistência,Alto (8%),B1,SEM_SOBRA,1
+2027,Persistência,Alto (8%),B2,ATENCAO,47
+2027,Persistência,Alto (8%),B2,MENOR_COMPROMETIMENTO,24
+2027,Persistência,Alto (8%),B2,SEM_DADOS,20
+2027,Persistência,Alto (8%),B2,SEM_SOBRA,5
+2027,Persistência,Alto (8%),C1,ATENCAO,48
+2027,Persistência,Alto (8%),C1,MENOR_COMPROMETIMENTO,3
+2027,Persistência,Alto (8%),C1,SEM_DADOS,20
+2027,Persistência,Alto (8%),C1,SEM_SOBRA,25
+2027,Persistência,Alto (8%),C2,ATENCAO,9
+2027,Persistência,Alto (8%),C2,MENOR_COMPROMETIMENTO,1
+2027,Persistência,Alto (8%),C2,SEM_DADOS,20
+2027,Persistência,Alto (8%),C2,SEM_SOBRA,66
+2027,Persistência,Alto (8%),D/E,SEM_DADOS,20
+2027,Persistência,Alto (8%),D/E,SEM_SOBRA,76
+2027,Persistência,Baixo (0%),B1,ATENCAO,22
+2027,Persistência,Baixo (0%),B1,MENOR_COMPROMETIMENTO,53
+2027,Persistência,Baixo (0%),B1,SEM_DADOS,20
+2027,Persistência,Baixo (0%),B1,SEM_SOBRA,1
+2027,Persistência,Baixo (0%),B2,ATENCAO,52
+2027,Persistência,Baixo (0%),B2,MENOR_COMPROMETIMENTO,18
+2027,Persistência,Baixo (0%),B2,SEM_DADOS,20
+2027,Persistência,Baixo (0%),B2,SEM_SOBRA,6
+2027,Persistência,Baixo (0%),C1,ATENCAO,39
+2027,Persistência,Baixo (0%),C1,MENOR_COMPROMETIMENTO,3
+2027,Persistência,Baixo (0%),C1,SEM_DADOS,20
+2027,Persistência,Baixo (0%),C1,SEM_SOBRA,34
+2027,Persistência,Baixo (0%),C2,ATENCAO,5
+2027,Persistência,Baixo (0%),C2,SEM_DADOS,20
+2027,Persistência,Baixo (0%),C2,SEM_SOBRA,71
+2027,Persistência,Baixo (0%),D/E,SEM_DADOS,20
+2027,Persistência,Baixo (0%),D/E,SEM_SOBRA,76
+2027,Persistência,Central (4%),B1,ATENCAO,22
+2027,Persistência,Central (4%),B1,MENOR_COMPROMETIMENTO,53
+2027,Persistência,Central (4%),B1,SEM_DADOS,20
+2027,Persistência,Central (4%),B1,SEM_SOBRA,1
+2027,Persistência,Central (4%),B2,ATENCAO,49
+2027,Persistência,Central (4%),B2,MENOR_COMPROMETIMENTO,21
+2027,Persistência,Central (4%),B2,SEM_DADOS,20
+2027,Persistência,Central (4%),B2,SEM_SOBRA,6
+2027,Persistência,Central (4%),C1,ATENCAO,45
+2027,Persistência,Central (4%),C1,MENOR_COMPROMETIMENTO,3
+2027,Persistência,Central (4%),C1,SEM_DADOS,20
+2027,Persistência,Central (4%),C1,SEM_SOBRA,28
+2027,Persistência,Central (4%),C2,ATENCAO,7
+2027,Persistência,Central (4%),C2,MENOR_COMPROMETIMENTO,1
+2027,Persistência,Central (4%),C2,SEM_DADOS,20
+2027,Persistência,Central (4%),C2,SEM_SOBRA,68
+2027,Persistência,Central (4%),D/E,SEM_DADOS,20
+2027,Persistência,Central (4%),D/E,SEM_SOBRA,76
+2028,Holt log,Alto (8%),B1,ATENCAO,22
+2028,Holt log,Alto (8%),B1,MENOR_COMPROMETIMENTO,53
+2028,Holt log,Alto (8%),B1,SEM_DADOS,20
+2028,Holt log,Alto (8%),B1,SEM_SOBRA,1
+2028,Holt log,Alto (8%),B2,ATENCAO,50
+2028,Holt log,Alto (8%),B2,MENOR_COMPROMETIMENTO,20
+2028,Holt log,Alto (8%),B2,SEM_DADOS,20
+2028,Holt log,Alto (8%),B2,SEM_SOBRA,6
+2028,Holt log,Alto (8%),C1,ATENCAO,45
+2028,Holt log,Alto (8%),C1,MENOR_COMPROMETIMENTO,3
+2028,Holt log,Alto (8%),C1,SEM_DADOS,20
+2028,Holt log,Alto (8%),C1,SEM_SOBRA,28
+2028,Holt log,Alto (8%),C2,ATENCAO,7
+2028,Holt log,Alto (8%),C2,MENOR_COMPROMETIMENTO,1
+2028,Holt log,Alto (8%),C2,SEM_DADOS,20
+2028,Holt log,Alto (8%),C2,SEM_SOBRA,68
+2028,Holt log,Alto (8%),D/E,SEM_DADOS,20
+2028,Holt log,Alto (8%),D/E,SEM_SOBRA,76
+2028,Holt log,Baixo (0%),B1,ATENCAO,32
+2028,Holt log,Baixo (0%),B1,MENOR_COMPROMETIMENTO,42
+2028,Holt log,Baixo (0%),B1,SEM_DADOS,20
+2028,Holt log,Baixo (0%),B1,SEM_SOBRA,2
+2028,Holt log,Baixo (0%),B2,ATENCAO,55
+2028,Holt log,Baixo (0%),B2,MENOR_COMPROMETIMENTO,13
+2028,Holt log,Baixo (0%),B2,SEM_DADOS,20
+2028,Holt log,Baixo (0%),B2,SEM_SOBRA,8
+2028,Holt log,Baixo (0%),C1,ATENCAO,34
+2028,Holt log,Baixo (0%),C1,MENOR_COMPROMETIMENTO,1
+2028,Holt log,Baixo (0%),C1,SEM_DADOS,20
+2028,Holt log,Baixo (0%),C1,SEM_SOBRA,41
+2028,Holt log,Baixo (0%),C2,ATENCAO,3
+2028,Holt log,Baixo (0%),C2,SEM_DADOS,20
+2028,Holt log,Baixo (0%),C2,SEM_SOBRA,73
+2028,Holt log,Baixo (0%),D/E,SEM_DADOS,20
+2028,Holt log,Baixo (0%),D/E,SEM_SOBRA,76
+2028,Holt log,Central (4%),B1,ATENCAO,25
+2028,Holt log,Central (4%),B1,MENOR_COMPROMETIMENTO,50
+2028,Holt log,Central (4%),B1,SEM_DADOS,20
+2028,Holt log,Central (4%),B1,SEM_SOBRA,1
+2028,Holt log,Central (4%),B2,ATENCAO,53
+2028,Holt log,Central (4%),B2,MENOR_COMPROMETIMENTO,16
+2028,Holt log,Central (4%),B2,SEM_DADOS,20
+2028,Holt log,Central (4%),B2,SEM_SOBRA,7
+2028,Holt log,Central (4%),C1,ATENCAO,39
+2028,Holt log,Central (4%),C1,MENOR_COMPROMETIMENTO,3
+2028,Holt log,Central (4%),C1,SEM_DADOS,20
+2028,Holt log,Central (4%),C1,SEM_SOBRA,34
+2028,Holt log,Central (4%),C2,ATENCAO,5
+2028,Holt log,Central (4%),C2,SEM_DADOS,20
+2028,Holt log,Central (4%),C2,SEM_SOBRA,71
+2028,Holt log,Central (4%),D/E,SEM_DADOS,20
+2028,Holt log,Central (4%),D/E,SEM_SOBRA,76
+2028,Linear log,Alto (8%),B1,ATENCAO,25
+2028,Linear log,Alto (8%),B1,MENOR_COMPROMETIMENTO,50
+2028,Linear log,Alto (8%),B1,SEM_DADOS,20
+2028,Linear log,Alto (8%),B1,SEM_SOBRA,1
+2028,Linear log,Alto (8%),B2,ATENCAO,53
+2028,Linear log,Alto (8%),B2,MENOR_COMPROMETIMENTO,16
+2028,Linear log,Alto (8%),B2,SEM_DADOS,20
+2028,Linear log,Alto (8%),B2,SEM_SOBRA,7
+2028,Linear log,Alto (8%),C1,ATENCAO,39
+2028,Linear log,Alto (8%),C1,MENOR_COMPROMETIMENTO,3
+2028,Linear log,Alto (8%),C1,SEM_DADOS,20
+2028,Linear log,Alto (8%),C1,SEM_SOBRA,34
+2028,Linear log,Alto (8%),C2,ATENCAO,5
+2028,Linear log,Alto (8%),C2,SEM_DADOS,20
+2028,Linear log,Alto (8%),C2,SEM_SOBRA,71
+2028,Linear log,Alto (8%),D/E,SEM_DADOS,20
+2028,Linear log,Alto (8%),D/E,SEM_SOBRA,76
+2028,Linear log,Baixo (0%),B1,ATENCAO,36
+2028,Linear log,Baixo (0%),B1,MENOR_COMPROMETIMENTO,38
+2028,Linear log,Baixo (0%),B1,SEM_DADOS,20
+2028,Linear log,Baixo (0%),B1,SEM_SOBRA,2
+2028,Linear log,Baixo (0%),B2,ATENCAO,54
+2028,Linear log,Baixo (0%),B2,MENOR_COMPROMETIMENTO,10
+2028,Linear log,Baixo (0%),B2,SEM_DADOS,20
+2028,Linear log,Baixo (0%),B2,SEM_SOBRA,12
+2028,Linear log,Baixo (0%),C1,ATENCAO,31
+2028,Linear log,Baixo (0%),C1,MENOR_COMPROMETIMENTO,1
+2028,Linear log,Baixo (0%),C1,SEM_DADOS,20
+2028,Linear log,Baixo (0%),C1,SEM_SOBRA,44
+2028,Linear log,Baixo (0%),C2,ATENCAO,3
+2028,Linear log,Baixo (0%),C2,SEM_DADOS,20
+2028,Linear log,Baixo (0%),C2,SEM_SOBRA,73
+2028,Linear log,Baixo (0%),D/E,SEM_DADOS,20
+2028,Linear log,Baixo (0%),D/E,SEM_SOBRA,76
+2028,Linear log,Central (4%),B1,ATENCAO,33
+2028,Linear log,Central (4%),B1,MENOR_COMPROMETIMENTO,42
+2028,Linear log,Central (4%),B1,SEM_DADOS,20
+2028,Linear log,Central (4%),B1,SEM_SOBRA,1
+2028,Linear log,Central (4%),B2,ATENCAO,55
+2028,Linear log,Central (4%),B2,MENOR_COMPROMETIMENTO,13
+2028,Linear log,Central (4%),B2,SEM_DADOS,20
+2028,Linear log,Central (4%),B2,SEM_SOBRA,8
+2028,Linear log,Central (4%),C1,ATENCAO,36
+2028,Linear log,Central (4%),C1,MENOR_COMPROMETIMENTO,1
+2028,Linear log,Central (4%),C1,SEM_DADOS,20
+2028,Linear log,Central (4%),C1,SEM_SOBRA,39
+2028,Linear log,Central (4%),C2,ATENCAO,3
+2028,Linear log,Central (4%),C2,SEM_DADOS,20
+2028,Linear log,Central (4%),C2,SEM_SOBRA,73
+2028,Linear log,Central (4%),D/E,SEM_DADOS,20
+2028,Linear log,Central (4%),D/E,SEM_SOBRA,76
+2028,Persistência,Alto (8%),B1,ATENCAO,14
+2028,Persistência,Alto (8%),B1,MENOR_COMPROMETIMENTO,61
+2028,Persistência,Alto (8%),B1,SEM_DADOS,20
+2028,Persistência,Alto (8%),B1,SEM_SOBRA,1
+2028,Persistência,Alto (8%),B2,ATENCAO,42
+2028,Persistência,Alto (8%),B2,MENOR_COMPROMETIMENTO,31
+2028,Persistência,Alto (8%),B2,SEM_DADOS,20
+2028,Persistência,Alto (8%),B2,SEM_SOBRA,3
+2028,Persistência,Alto (8%),C1,ATENCAO,51
+2028,Persistência,Alto (8%),C1,MENOR_COMPROMETIMENTO,4
+2028,Persistência,Alto (8%),C1,SEM_DADOS,20
+2028,Persistência,Alto (8%),C1,SEM_SOBRA,21
+2028,Persistência,Alto (8%),C2,ATENCAO,14
+2028,Persistência,Alto (8%),C2,MENOR_COMPROMETIMENTO,1
+2028,Persistência,Alto (8%),C2,SEM_DADOS,20
+2028,Persistência,Alto (8%),C2,SEM_SOBRA,61
+2028,Persistência,Alto (8%),D/E,SEM_DADOS,20
+2028,Persistência,Alto (8%),D/E,SEM_SOBRA,76
+2028,Persistência,Baixo (0%),B1,ATENCAO,22
+2028,Persistência,Baixo (0%),B1,MENOR_COMPROMETIMENTO,53
+2028,Persistência,Baixo (0%),B1,SEM_DADOS,20
+2028,Persistência,Baixo (0%),B1,SEM_SOBRA,1
+2028,Persistência,Baixo (0%),B2,ATENCAO,52
+2028,Persistência,Baixo (0%),B2,MENOR_COMPROMETIMENTO,18
+2028,Persistência,Baixo (0%),B2,SEM_DADOS,20
+2028,Persistência,Baixo (0%),B2,SEM_SOBRA,6
+2028,Persistência,Baixo (0%),C1,ATENCAO,39
+2028,Persistência,Baixo (0%),C1,MENOR_COMPROMETIMENTO,3
+2028,Persistência,Baixo (0%),C1,SEM_DADOS,20
+2028,Persistência,Baixo (0%),C1,SEM_SOBRA,34
+2028,Persistência,Baixo (0%),C2,ATENCAO,5
+2028,Persistência,Baixo (0%),C2,SEM_DADOS,20
+2028,Persistência,Baixo (0%),C2,SEM_SOBRA,71
+2028,Persistência,Baixo (0%),D/E,SEM_DADOS,20
+2028,Persistência,Baixo (0%),D/E,SEM_SOBRA,76
+2028,Persistência,Central (4%),B1,ATENCAO,20
+2028,Persistência,Central (4%),B1,MENOR_COMPROMETIMENTO,55
+2028,Persistência,Central (4%),B1,SEM_DADOS,20
+2028,Persistência,Central (4%),B1,SEM_SOBRA,1
+2028,Persistência,Central (4%),B2,ATENCAO,47
+2028,Persistência,Central (4%),B2,MENOR_COMPROMETIMENTO,24
+2028,Persistência,Central (4%),B2,SEM_DADOS,20
+2028,Persistência,Central (4%),B2,SEM_SOBRA,5
+2028,Persistência,Central (4%),C1,ATENCAO,48
+2028,Persistência,Central (4%),C1,MENOR_COMPROMETIMENTO,3
+2028,Persistência,Central (4%),C1,SEM_DADOS,20
+2028,Persistência,Central (4%),C1,SEM_SOBRA,25
+2028,Persistência,Central (4%),C2,ATENCAO,7
+2028,Persistência,Central (4%),C2,MENOR_COMPROMETIMENTO,1
+2028,Persistência,Central (4%),C2,SEM_DADOS,20
+2028,Persistência,Central (4%),C2,SEM_SOBRA,68
+2028,Persistência,Central (4%),D/E,SEM_DADOS,20
+2028,Persistência,Central (4%),D/E,SEM_SOBRA,76
+2029,Holt log,Alto (8%),B1,ATENCAO,22
+2029,Holt log,Alto (8%),B1,MENOR_COMPROMETIMENTO,53
+2029,Holt log,Alto (8%),B1,SEM_DADOS,20
+2029,Holt log,Alto (8%),B1,SEM_SOBRA,1
+2029,Holt log,Alto (8%),B2,ATENCAO,50
+2029,Holt log,Alto (8%),B2,MENOR_COMPROMETIMENTO,20
+2029,Holt log,Alto (8%),B2,SEM_DADOS,20
+2029,Holt log,Alto (8%),B2,SEM_SOBRA,6
+2029,Holt log,Alto (8%),C1,ATENCAO,47
+2029,Holt log,Alto (8%),C1,MENOR_COMPROMETIMENTO,3
+2029,Holt log,Alto (8%),C1,SEM_DADOS,20
+2029,Holt log,Alto (8%),C1,SEM_SOBRA,26
+2029,Holt log,Alto (8%),C2,ATENCAO,7
+2029,Holt log,Alto (8%),C2,MENOR_COMPROMETIMENTO,1
+2029,Holt log,Alto (8%),C2,SEM_DADOS,20
+2029,Holt log,Alto (8%),C2,SEM_SOBRA,68
+2029,Holt log,Alto (8%),D/E,SEM_DADOS,20
+2029,Holt log,Alto (8%),D/E,SEM_SOBRA,76
+2029,Holt log,Baixo (0%),B1,ATENCAO,34
+2029,Holt log,Baixo (0%),B1,MENOR_COMPROMETIMENTO,40
+2029,Holt log,Baixo (0%),B1,SEM_DADOS,20
+2029,Holt log,Baixo (0%),B1,SEM_SOBRA,2
+2029,Holt log,Baixo (0%),B2,ATENCAO,54
+2029,Holt log,Baixo (0%),B2,MENOR_COMPROMETIMENTO,10
+2029,Holt log,Baixo (0%),B2,SEM_DADOS,20
+2029,Holt log,Baixo (0%),B2,SEM_SOBRA,12
+2029,Holt log,Baixo (0%),C1,ATENCAO,31
+2029,Holt log,Baixo (0%),C1,MENOR_COMPROMETIMENTO,1
+2029,Holt log,Baixo (0%),C1,SEM_DADOS,20
+2029,Holt log,Baixo (0%),C1,SEM_SOBRA,44
+2029,Holt log,Baixo (0%),C2,ATENCAO,3
+2029,Holt log,Baixo (0%),C2,SEM_DADOS,20
+2029,Holt log,Baixo (0%),C2,SEM_SOBRA,73
+2029,Holt log,Baixo (0%),D/E,SEM_DADOS,20
+2029,Holt log,Baixo (0%),D/E,SEM_SOBRA,76
+2029,Holt log,Central (4%),B1,ATENCAO,27
+2029,Holt log,Central (4%),B1,MENOR_COMPROMETIMENTO,48
+2029,Holt log,Central (4%),B1,SEM_DADOS,20
+2029,Holt log,Central (4%),B1,SEM_SOBRA,1
+2029,Holt log,Central (4%),B2,ATENCAO,52
+2029,Holt log,Central (4%),B2,MENOR_COMPROMETIMENTO,16
+2029,Holt log,Central (4%),B2,SEM_DADOS,20
+2029,Holt log,Central (4%),B2,SEM_SOBRA,8
+2029,Holt log,Central (4%),C1,ATENCAO,38
+2029,Holt log,Central (4%),C1,MENOR_COMPROMETIMENTO,2
+2029,Holt log,Central (4%),C1,SEM_DADOS,20
+2029,Holt log,Central (4%),C1,SEM_SOBRA,36
+2029,Holt log,Central (4%),C2,ATENCAO,4
+2029,Holt log,Central (4%),C2,SEM_DADOS,20
+2029,Holt log,Central (4%),C2,SEM_SOBRA,72
+2029,Holt log,Central (4%),D/E,SEM_DADOS,20
+2029,Holt log,Central (4%),D/E,SEM_SOBRA,76
+2029,Linear log,Alto (8%),B1,ATENCAO,27
+2029,Linear log,Alto (8%),B1,MENOR_COMPROMETIMENTO,48
+2029,Linear log,Alto (8%),B1,SEM_DADOS,20
+2029,Linear log,Alto (8%),B1,SEM_SOBRA,1
+2029,Linear log,Alto (8%),B2,ATENCAO,52
+2029,Linear log,Alto (8%),B2,MENOR_COMPROMETIMENTO,16
+2029,Linear log,Alto (8%),B2,SEM_DADOS,20
+2029,Linear log,Alto (8%),B2,SEM_SOBRA,8
+2029,Linear log,Alto (8%),C1,ATENCAO,40
+2029,Linear log,Alto (8%),C1,MENOR_COMPROMETIMENTO,2
+2029,Linear log,Alto (8%),C1,SEM_DADOS,20
+2029,Linear log,Alto (8%),C1,SEM_SOBRA,34
+2029,Linear log,Alto (8%),C2,ATENCAO,5
+2029,Linear log,Alto (8%),C2,SEM_DADOS,20
+2029,Linear log,Alto (8%),C2,SEM_SOBRA,71
+2029,Linear log,Alto (8%),D/E,SEM_DADOS,20
+2029,Linear log,Alto (8%),D/E,SEM_SOBRA,76
+2029,Linear log,Baixo (0%),B1,ATENCAO,40
+2029,Linear log,Baixo (0%),B1,MENOR_COMPROMETIMENTO,34
+2029,Linear log,Baixo (0%),B1,SEM_DADOS,20
+2029,Linear log,Baixo (0%),B1,SEM_SOBRA,2
+2029,Linear log,Baixo (0%),B2,ATENCAO,58
+2029,Linear log,Baixo (0%),B2,MENOR_COMPROMETIMENTO,5
+2029,Linear log,Baixo (0%),B2,SEM_DADOS,20
+2029,Linear log,Baixo (0%),B2,SEM_SOBRA,13
+2029,Linear log,Baixo (0%),C1,ATENCAO,23
+2029,Linear log,Baixo (0%),C1,MENOR_COMPROMETIMENTO,1
+2029,Linear log,Baixo (0%),C1,SEM_DADOS,20
+2029,Linear log,Baixo (0%),C1,SEM_SOBRA,52
+2029,Linear log,Baixo (0%),C2,ATENCAO,1
+2029,Linear log,Baixo (0%),C2,SEM_DADOS,20
+2029,Linear log,Baixo (0%),C2,SEM_SOBRA,75
+2029,Linear log,Baixo (0%),D/E,SEM_DADOS,20
+2029,Linear log,Baixo (0%),D/E,SEM_SOBRA,76
+2029,Linear log,Central (4%),B1,ATENCAO,34
+2029,Linear log,Central (4%),B1,MENOR_COMPROMETIMENTO,40
+2029,Linear log,Central (4%),B1,SEM_DADOS,20
+2029,Linear log,Central (4%),B1,SEM_SOBRA,2
+2029,Linear log,Central (4%),B2,ATENCAO,56
+2029,Linear log,Central (4%),B2,MENOR_COMPROMETIMENTO,10
+2029,Linear log,Central (4%),B2,SEM_DADOS,20
+2029,Linear log,Central (4%),B2,SEM_SOBRA,10
+2029,Linear log,Central (4%),C1,ATENCAO,33
+2029,Linear log,Central (4%),C1,MENOR_COMPROMETIMENTO,1
+2029,Linear log,Central (4%),C1,SEM_DADOS,20
+2029,Linear log,Central (4%),C1,SEM_SOBRA,42
+2029,Linear log,Central (4%),C2,ATENCAO,3
+2029,Linear log,Central (4%),C2,SEM_DADOS,20
+2029,Linear log,Central (4%),C2,SEM_SOBRA,73
+2029,Linear log,Central (4%),D/E,SEM_DADOS,20
+2029,Linear log,Central (4%),D/E,SEM_SOBRA,76
+2029,Persistência,Alto (8%),B1,ATENCAO,12
+2029,Persistência,Alto (8%),B1,MENOR_COMPROMETIMENTO,63
+2029,Persistência,Alto (8%),B1,SEM_DADOS,20
+2029,Persistência,Alto (8%),B1,SEM_SOBRA,1
+2029,Persistência,Alto (8%),B2,ATENCAO,40
+2029,Persistência,Alto (8%),B2,MENOR_COMPROMETIMENTO,34
+2029,Persistência,Alto (8%),B2,SEM_DADOS,20
+2029,Persistência,Alto (8%),B2,SEM_SOBRA,2
+2029,Persistência,Alto (8%),C1,ATENCAO,53
+2029,Persistência,Alto (8%),C1,MENOR_COMPROMETIMENTO,5
+2029,Persistência,Alto (8%),C1,SEM_DADOS,20
+2029,Persistência,Alto (8%),C1,SEM_SOBRA,18
+2029,Persistência,Alto (8%),C2,ATENCAO,16
+2029,Persistência,Alto (8%),C2,MENOR_COMPROMETIMENTO,1
+2029,Persistência,Alto (8%),C2,SEM_DADOS,20
+2029,Persistência,Alto (8%),C2,SEM_SOBRA,59
+2029,Persistência,Alto (8%),D/E,SEM_DADOS,20
+2029,Persistência,Alto (8%),D/E,SEM_SOBRA,76
+2029,Persistência,Baixo (0%),B1,ATENCAO,22
+2029,Persistência,Baixo (0%),B1,MENOR_COMPROMETIMENTO,53
+2029,Persistência,Baixo (0%),B1,SEM_DADOS,20
+2029,Persistência,Baixo (0%),B1,SEM_SOBRA,1
+2029,Persistência,Baixo (0%),B2,ATENCAO,52
+2029,Persistência,Baixo (0%),B2,MENOR_COMPROMETIMENTO,18
+2029,Persistência,Baixo (0%),B2,SEM_DADOS,20
+2029,Persistência,Baixo (0%),B2,SEM_SOBRA,6
+2029,Persistência,Baixo (0%),C1,ATENCAO,39
+2029,Persistência,Baixo (0%),C1,MENOR_COMPROMETIMENTO,3
+2029,Persistência,Baixo (0%),C1,SEM_DADOS,20
+2029,Persistência,Baixo (0%),C1,SEM_SOBRA,34
+2029,Persistência,Baixo (0%),C2,ATENCAO,5
+2029,Persistência,Baixo (0%),C2,SEM_DADOS,20
+2029,Persistência,Baixo (0%),C2,SEM_SOBRA,71
+2029,Persistência,Baixo (0%),D/E,SEM_DADOS,20
+2029,Persistência,Baixo (0%),D/E,SEM_SOBRA,76
+2029,Persistência,Central (4%),B1,ATENCAO,19
+2029,Persistência,Central (4%),B1,MENOR_COMPROMETIMENTO,56
+2029,Persistência,Central (4%),B1,SEM_DADOS,20
+2029,Persistência,Central (4%),B1,SEM_SOBRA,1
+2029,Persistência,Central (4%),B2,ATENCAO,44
+2029,Persistência,Central (4%),B2,MENOR_COMPROMETIMENTO,29
+2029,Persistência,Central (4%),B2,SEM_DADOS,20
+2029,Persistência,Central (4%),B2,SEM_SOBRA,3
+2029,Persistência,Central (4%),C1,ATENCAO,50
+2029,Persistência,Central (4%),C1,MENOR_COMPROMETIMENTO,3
+2029,Persistência,Central (4%),C1,SEM_DADOS,20
+2029,Persistência,Central (4%),C1,SEM_SOBRA,23
+2029,Persistência,Central (4%),C2,ATENCAO,9
+2029,Persistência,Central (4%),C2,MENOR_COMPROMETIMENTO,1
+2029,Persistência,Central (4%),C2,SEM_DADOS,20
+2029,Persistência,Central (4%),C2,SEM_SOBRA,66
+2029,Persistência,Central (4%),D/E,SEM_DADOS,20
+2029,Persistência,Central (4%),D/E,SEM_SOBRA,76

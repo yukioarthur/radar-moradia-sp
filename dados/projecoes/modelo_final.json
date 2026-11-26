@@ -1,0 +1,14 @@
+{
+  "modelo_referencia": "Holt log",
+  "meses_treino": 60,
+  "ultimo_observado": "2026-10",
+  "mes_base_distrital": "2026-11",
+  "horizonte_avaliado_meses": 12,
+  "horizonte_maximo_cenario_meses": 37,
+  "coef_log_mes": 0.008821557601053161,
+  "intercepto": 5.055059960775102,
+  "alpha": 0.9999,
+  "beta": 0.9999,
+  "holt_nit": 5,
+  "holt_convergiu": true
+}
