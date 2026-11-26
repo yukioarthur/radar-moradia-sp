@@ -1,0 +1,13 @@
+# Segurança e validação para publicação
+
+Revisão de 26/11/2026. Este registro descreve verificações realizadas, não certifica ausência de falhas.
+
+- **Dependências:** instalação limpa em Python 3.12.14 com `streamlit==1.67.0`, `plotly==7.1.0` e `pandas==3.0.1`. O `pip-audit` consultou 36 pacotes, incluindo dependências indiretas. Não encontrou vulnerabilidades conhecidas após atualizar o instalador local `pip` de 25.0.1 para 26.3. Os três requisitos do aplicativo não foram alterados. `pip check` não encontrou incompatibilidades.
+- **Credenciais:** varredura por padrões e nomes de arquivos nos 31 blobs e na mensagem do único commit então existente. Não foram encontrados tokens reconhecidos, chaves privadas ou arquivos sensíveis. O GitHub informou zero alertas abertos de secret scanning; secret scanning e push protection estavam habilitados.
+- **Permissões:** permissões padrão de workflows GitHub somente para leitura, sem aprovação de pull requests por workflows. O deploy deste repositório público não requer liberar repositórios privados. A consulta de alertas Dependabot retornou HTTP 403; por isso não foi usada como evidência de ausência de alertas. A consulta independente `pip-audit` foi concluída.
+- **Exposição:** tabelas numéricas agregadas por distrito e cenários já publicados; sem anúncios individuais, contatos, fotos, planilha original, notebooks ou arquivos de autenticação. CSVs e propriedades geográficas revisados. Direitos das fontes estão em `FONTES_E_DIREITOS.md` e `LICENCIAMENTO.md`.
+- **Aplicativo:** sem upload, execução de código a partir de entrada do visitante, desserialização de pickle ou caminhos de arquivo controlados pelo usuário. CORS e proteção XSRF habilitados nos padrões instalados; serviço adicional de arquivos estáticos desabilitado.
+- **Testes locais:** mapa renderizado no navegador; cinco gráficos e nove indicadores; filtros de renda, distrito, modelo e ano; distrito com dados e distrito sem dados; projeções e download real do PDF. O PDF baixado teve SHA256 idêntico ao arquivo aprovado. Dados, classificação, métricas, mapas e relatório permaneceram inalterados.
+- **Correção no repositório:** ampliação do `.gitignore` para variantes de arquivos `.env`, arquivos de segredos do Streamlit e formatos comuns de chaves/certificados privados.
+
+O instalador e o sistema operacional gerenciados pelo Streamlit Cloud dependem do serviço. Testes locais não substituem a verificação do aplicativo público e dos logs após o deploy. Dependências indiretas podem mudar em instalações futuras; uma nova instalação exige nova consulta de vulnerabilidades. A varredura por padrões não detecta necessariamente todo segredo possível.

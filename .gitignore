@@ -5,5 +5,12 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .env
+.env.*
+*.env
 .streamlit/secrets.toml
+.streamlit/secrets*.toml
+*.pem
+*.key
+*.p12
+*.pfx
 dist_publicacao_github/
